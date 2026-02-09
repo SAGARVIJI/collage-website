@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Student Industry Portal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Top Header -->
+    <div class="top-header">
+        <div class="container">
+            <div class="logo-section">
+                <img src="assets/images/logo.png" alt="Portal Logo" class="logo" onerror="this.style.display='none'">
+                <div class="portal-name">
+                    <h1>Student Industry Portal</h1>
+                    <p>Bridging Academia and Industry</p>
+                </div>
+            </div>
+            <div class="affiliations">
+                <div class="affiliation-item">
+                    <img src="assets/images/nba.png" alt="NBA" onerror="this.style.display='none'">
+                    <span>NBA Accredited</span>
+                </div>
+                <div class="affiliation-item">
+                    <img src="assets/images/ieee.png" alt="IEEE" onerror="this.style.display='none'">
+                    <span>IEEE Partner</span>
+                </div>
+                <div class="affiliation-item">
+                    <img src="assets/images/industry.png" alt="Industry" onerror="this.style.display='none'">
+                    <span>100+ Industry Partners</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="container">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="iv.html">Industrial Visits</a></li>
+                <li><a href="activities.html">Activities</a></li>
+                <li><a href="industry.html">Industry Connections</a></li>
+                <li><a href="documents.html">Documents & Papers</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="alumni.html">Alumni</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Get in Touch - We're Here to Help</p>
+        </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section class="contact-info-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <h3>Email</h3>
+                    <p>info@studentindustryportal.org</p>
+                    <p>projects@studentindustryportal.org</p>
+                    <p>partnerships@studentindustryportal.org</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3>Phone</h3>
+                    <p>Main Office: +91 123 456 7890</p>
+                    <p>Projects: +91 123 456 7891</p>
+                    <p>Industry Relations: +91 123 456 7892</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>Address</h3>
+                    <p>Innovation Hub</p>
+                    <p>Tech City, Technology Park</p>
+                    <p>Bangalore - 560001, India</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">🕐</div>
+                    <h3>Office Hours</h3>
+                    <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                    <p>Saturday: 10:00 AM - 2:00 PM</p>
+                    <p>Sunday: Closed</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-intro">
+                    <h2>Send Us a Message</h2>
+                    <p>Have questions or want to get involved? Fill out the form below and we'll get back to you within 24 hours.</p>
+                </div>
+                <form class="contact-form" action="#" method="POST">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+91 1234567890">
+                        </div>
+                        <div class="form-group">
+                            <label for="category">I am a *</label>
+                            <select id="category" name="category" required>
+                                <option value="">Select Category</option>
+                                <option value="student">Student</option>
+                                <option value="faculty">Faculty Member</option>
+                                <option value="industry">Industry Partner</option>
+                                <option value="institution">Educational Institution</option>
+                                <option value="alumni">Alumni</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <input type="text" id="subject" name="subject" required placeholder="What is this regarding?">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="6" required placeholder="Tell us more about your inquiry..."></textarea>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="newsletter" name="newsletter">
+                        <label for="newsletter">Subscribe to our newsletter for updates on events and opportunities</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Department Contacts -->
+    <section class="departments-section">
+        <div class="container">
+            <h2 class="section-title">Department Contacts</h2>
+            <div class="departments-grid">
+                <div class="department-card">
+                    <h3>Student Projects</h3>
+                    <p class="dept-head">Prof. Vikram Singh</p>
+                    <p>📧 projects@studentindustryportal.org</p>
+                    <p>📞 +91 123 456 7891</p>
+                    <p class="dept-desc">For queries about student projects, project applications, and project mentorship.</p>
+                </div>
+                <div class="department-card">
+                    <h3>Industry Relations</h3>
+                    <p class="dept-head">Prof. Sneha Reddy</p>
+                    <p>📧 partnerships@studentindustryportal.org</p>
+                    <p>📞 +91 123 456 7892</p>
+                    <p class="dept-desc">For industry partnerships, collaborations, and sponsorship opportunities.</p>
+                </div>
+                <div class="department-card">
+                    <h3>Industrial Visits</h3>
+                    <p class="dept-head">Mr. Anil Kumar</p>
+                    <p>📧 visits@studentindustryportal.org</p>
+                    <p>📞 +91 123 456 7893</p>
+                    <p class="dept-desc">For scheduling industrial visits, site visit requests, and visit registrations.</p>
+                </div>
+                <div class="department-card">
+                    <h3>Events & Activities</h3>
+                    <p class="dept-head">Ms. Priya Sharma</p>
+                    <p>📧 events@studentindustryportal.org</p>
+                    <p>📞 +91 123 456 7894</p>
+                    <p class="dept-desc">For workshop registrations, hackathons, seminars, and other activities.</p>
+                </div>
+                <div class="department-card">
+                    <h3>Research & Publications</h3>
+                    <p class="dept-head">Dr. Meera Krishnan</p>
+                    <p>📧 research@studentindustryportal.org</p>
+                    <p>📞 +91 123 456 7895</p>
+                    <p class="dept-desc">For research collaborations, paper submissions, and publication queries.</p>
+                </div>
+                <div class="department-card">
+                    <h3>Alumni Relations</h3>
+                    <p class="dept-head">Mr. Rajesh Kumar</p>
+                    <p>📧 alumni@studentindustryportal.org</p>
+                    <p>📞 +91 123 456 7896</p>
+                    <p class="dept-desc">For alumni networking, mentorship programs, and alumni events.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title">Visit Our Office</h2>
+            <div class="map-container">
+                <div class="map-placeholder">
+                    <p>📍 Innovation Hub, Tech City, Technology Park, Bangalore - 560001, India</p>
+                    <p style="margin-top: 20px; color: #666;">Interactive map would be embedded here using Google Maps or similar service.</p>
+                </div>
+            </div>
+            <div class="visit-info">
+                <h3>Directions</h3>
+                <p><strong>By Metro:</strong> Take the Purple Line to Technology Park Station. We are a 5-minute walk from Exit B.</p>
+                <p><strong>By Bus:</strong> Routes 201, 305, and 450 stop at Innovation Hub.</p>
+                <p><strong>By Car:</strong> Parking is available in the underground facility. Visitor parking is on Level P2.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>How can students participate in industry projects?</h3>
+                    <p>Students can apply for industry projects through our portal. Projects are posted regularly with requirements and deadlines. Selected students work in teams under the mentorship of industry professionals and faculty.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>How can companies become industry partners?</h3>
+                    <p>Companies interested in partnership can contact our Industry Relations team via email at partnerships@studentindustryportal.org. We offer various collaboration models including project sponsorship, internships, and research partnerships.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Are the workshops and events free?</h3>
+                    <p>Most of our workshops and events are free for registered students. Some specialized certification programs may have nominal fees. Event details include pricing information.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>How can I register for an industrial visit?</h3>
+                    <p>Industrial visit opportunities are announced on our events page. Students can register through the provided registration links. Seats are limited and allocated on a first-come, first-served basis.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can alumni contribute to the platform?</h3>
+                    <p>Yes! Alumni can contribute by becoming mentors, guest speakers, providing internship opportunities, or sponsoring projects. Contact our Alumni Relations team to get involved.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>How do I submit a research paper?</h3>
+                    <p>Research papers can be submitted through our document submission portal. All submissions undergo peer review. Contact our Research team at research@studentindustryportal.org for guidelines.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media -->
+    <section class="social-section">
+        <div class="container">
+            <h2 class="section-title">Connect on Social Media</h2>
+            <p>Follow us for daily updates, event announcements, and success stories.</p>
+            <div class="social-links">
+                <a href="#" class="social-link facebook">
+                    <span>Facebook</span>
+                </a>
+                <a href="#" class="social-link twitter">
+                    <span>Twitter</span>
+                </a>
+                <a href="#" class="social-link linkedin">
+                    <span>LinkedIn</span>
+                </a>
+                <a href="#" class="social-link instagram">
+                    <span>Instagram</span>
+                </a>
+                <a href="#" class="social-link youtube">
+                    <span>YouTube</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="events.html">Events</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="documents.html">Documents</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="alumni.html">Alumni</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Connect With Us</h3>
+                    <ul>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                        <li><a href="#">Instagram</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Information</h3>
+                    <p>Email: info@studentindustryportal.org</p>
+                    <p>Phone: +91 123 456 7890</p>
+                    <p>Address: Innovation Hub, Tech City</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Student Industry Portal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
